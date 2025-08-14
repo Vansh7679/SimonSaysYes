@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Simon Says Game</h1>
+        <div class="score">Score: 0</div>
+        <h2>Press any key to start the game</h2>
+        
+        <div class="btn-container">
+            <div class="line-01">
+                <div class="btn red" id="red" type="button"></div>
+                <div class="btn yellow" id="yellow" type="button"></div>
+            </div>
+            <div class="line-02">
+                <div class="btn green" id="green" type="button"></div>
+                <div class="btn purple" id="purple" type="button"></div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p>Watch the pattern and repeat it back!</p>
+            <p>Each level adds one more step to the sequence.</p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
